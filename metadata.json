@@ -1,0 +1,5 @@
+{
+  "name": "Algorithm Visualizer",
+  "description": "A retro-futuristic interactive algorithm visualizer with SQLite progress tracking.",
+  "requestFramePermissions": []
+}
